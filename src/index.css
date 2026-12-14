@@ -1,0 +1,77 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Noto Serif TC", "Cormorant Garamond", Georgia, serif;
+  --font-display: "Cormorant Garamond", "Noto Serif TC", Georgia, serif;
+  --font-sans: "Noto Sans TC", -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+:root {
+  color-scheme: dark;
+  --bg-sanctuary: #0B0E14;
+  --bg-elevated: #121620;
+  --bg-soft: #171C28;
+  --text-parchment: #EBE5D8;
+  --text-muted: #9E978B;
+  --accent-candle: #D9A74A;
+  --border-hairline: rgba(235, 229, 216, 0.1);
+}
+
+@layer base {
+  html {
+    background-color: var(--bg-sanctuary);
+    color: var(--text-parchment);
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: var(--bg-sanctuary);
+    color: var(--text-parchment);
+    letter-spacing: 0.015em;
+    min-height: 100vh;
+  }
+
+  h1, h2, h3, .font-sacred {
+    font-family: var(--font-serif);
+    text-wrap: balance;
+  }
+}
+
+.scripture-prose {
+  font-family: var(--font-serif);
+  line-height: 1.9;
+  letter-spacing: 0.02em;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Calm nocturnal scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0B0E14;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(235, 229, 216, 0.16);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(217, 167, 74, 0.4);
+}

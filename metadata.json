@@ -1,0 +1,6 @@
+{
+  "name": "Vespera 晚禱靜室",
+  "description": "專為天主教徒設計的靜謐深色夜間靈修、聖言誦讀、玫瑰經與慈悲串經、每日意識省察與 AI 靈修陪伴空間。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
